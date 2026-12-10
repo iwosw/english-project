@@ -1,6 +1,90 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#192d2a"><title>The Motherland Calls! | English Project</title><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f5ef;color:#202b28;font:17px/1.65 system-ui,-apple-system,sans-serif}a{color:inherit}main,nav{max-width:1080px;margin:auto;padding:0 24px}header{background:#192d2a;color:#fff}nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px;font-size:13px;font-weight:700;letter-spacing:.07em}nav a{text-decoration:none;color:#f6d69d}h1,h2{font-family:Georgia,serif;line-height:1.08;letter-spacing:-.04em}h1{font-size:clamp(44px,7vw,87px);margin:10px 0 15px}h2{font-size:clamp(30px,5vw,47px);margin:10px 0 20px}.tag{color:#8e5a24;font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.hero{padding:42px 0 28px;display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:center}.reading p{font-size:19px;line-height:1.8;margin:0}.reading p+p{margin-top:12px}.viewer{background:#22322e;border-radius:20px;overflow:hidden;color:#f5f2e9;box-shadow:0 12px 35px #192d2a22}iframe{display:block;width:100%;height:420px;border:0;background:#23312d}.viewer-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center;padding:12px 16px;font-size:12px}.viewer-bar a{color:#f6d69d}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 48px}.fact{background:#e8e9de;padding:15px 20px;border-radius:12px}.fact b{display:block;font:32px Georgia,serif}.fact small{color:#53625b}.quiz{padding:30px 0 48px;border-top:1px solid #d5d9cd}.quiz>p{margin-top:-6px;color:#51615b}.question{border:1px solid #d8ded4;background:white;border-radius:15px;margin:12px 0;padding:16px 20px;min-width:0}.question legend{font-weight:750;padding:0 5px}.choices{display:flex;gap:8px;flex-wrap:wrap}.choice{position:relative;display:flex;align-items:center;gap:8px;flex:1 1 130px;border:1px solid #d5dcd3;border-radius:9px;padding:12px;cursor:pointer;line-height:1.3}.choice:has(input:checked){background:#e4eee6;border-color:#48765c}.choice.correct{background:#dcefe1;border-color:#3a8050}.choice.wrong{background:#fce4e0;border-color:#ba6256}.choice input{accent-color:#315c45}.feedback{font-size:14px;color:#52635b;margin:8px 0 0}.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}button{border:0;border-radius:10px;background:#244d3b;color:white;padding:13px 22px;font:inherit;font-weight:700;cursor:pointer}button.secondary{background:#e2e8de;color:#244d3b}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ad7940;outline-offset:3px}#result{font-weight:800;font-size:21px}footer{border-top:1px solid #d5d9cd;padding:20px 0 36px;color:#64726a;font-size:12px}footer a{color:#315c45}@media(max-width:740px){main,nav{padding-left:16px;padding-right:16px}.hero{grid-template-columns:1fr;gap:20px;padding-top:24px}.reading p{font-size:18px}iframe{height:385px}.facts{margin-bottom:30px}.fact{padding:12px 8px}.fact b{font-size:23px}.question{padding:12px}.choices{flex-direction:column}.choice{flex:0 0 auto}}
-</style></head><body><header><nav><span>ENGLISH PROJECT · RUSSIA</span><a href="#quiz">Take the quiz ↓</a></nav></header><main><section class="hero"><article class="reading"><div class="tag">A famous Russian monument</div><h1>The Motherland Calls!</h1><p>The Motherland Calls is a famous statue in Volgograd, Russia. It stands on a hill called Mamayev Kurgan. It is 85 metres tall.</p><p>The statue opened in 1967. It shows a woman with a big sword. It helps people remember the heroes of the Battle of Stalingrad. It is a symbol of courage. Today, tourists can visit the hill, see the statue and take photos.</p></article><div class="viewer"><iframe title="Interactive 3D scan of The Motherland Calls" src="https://sketchfab.com/models/893bf47bc20b4d6d9b88a55c9d40dfe9/embed?autostart=1&amp;ui_theme=dark" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe><div class="viewer-bar"><span>Drag to turn · Pinch to zoom</span><a href="https://sketchfab.com/3d-models/the-motherland-calls-893bf47bc20b4d6d9b88a55c9d40dfe9" target="_blank" rel="noopener">Open 3D model ↗</a></div></div></section><div class="facts"><div class="fact"><b>85 m</b><small>Height</small></div><div class="fact"><b>1967</b><small>Year opened</small></div><div class="fact"><b>Russia</b><small>Country</small></div></div><section class="quiz" id="quiz"><div class="tag">Your turn</div><h2>Let's check!</h2><p>Read the text and choose one answer for each question.</p><form id="test"></form><div class="actions"><button id="check" type="button">Check answers</button><button id="reset" type="button" class="secondary">Try again</button><span id="result" role="status" aria-live="polite"></span></div></section><footer>3D scan: <a href="https://sketchfab.com/3d-models/the-motherland-calls-893bf47bc20b4d6d9b88a55c9d40dfe9">Neo_minigan, Sketchfab</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The 3D viewer needs internet access. History: <a href="https://whc.unesco.org/en/tentativelists/5936/">UNESCO</a>. <a href="https://en.wikipedia.org/wiki/The_Motherland_Calls">Photo and more information</a>.</footer></main><script>
-const data=[['Where is the statue?',['Moscow','Volgograd','Sochi'],1],['How tall is it?',['85 metres','15 metres','50 metres'],0],['When did it open?',['2000','1980','1967'],2],['What does the woman hold?',['A book','A sword','A flag'],1],['What can tourists do there?',['Take photos','Go skiing','Swim in the sea'],0]];const form=document.querySelector('#test'),result=document.querySelector('#result');function build(){form.replaceChildren();data.forEach(([q,options],i)=>{const field=document.createElement('fieldset');field.className='question';const legend=document.createElement('legend');legend.textContent=(i+1)+'. '+q;field.append(legend);const choices=document.createElement('div');choices.className='choices';options.forEach((v,j)=>{const label=document.createElement('label');label.className='choice';const input=document.createElement('input');input.type='radio';input.name='q'+i;input.value=j;label.append(input,document.createTextNode(v));choices.append(label)});field.append(choices);const feedback=document.createElement('p');feedback.className='feedback';feedback.hidden=true;field.append(feedback);form.append(field)});result.textContent=''}build();document.querySelector('#check').onclick=()=>{const fields=[...form.querySelectorAll('fieldset')],answers=fields.map(f=>f.querySelector('input:checked'));if(answers.some(a=>!a)){result.textContent='Please answer all five questions.';return}let score=0;fields.forEach((f,i)=>{const correct=data[i][2],answer=Number(answers[i].value),labels=f.querySelectorAll('label'),feedback=f.querySelector('.feedback');labels.forEach((l,j)=>{l.classList.toggle('correct',j===correct);l.classList.toggle('wrong',j===answer&&answer!==correct)});if(answer===correct)score++;feedback.hidden=false;feedback.textContent=answer===correct?'Correct!':'Correct answer: '+data[i][1][correct];f.querySelectorAll('input').forEach(x=>x.disabled=true)});result.textContent=score+'/5 — '+(score===5?'Excellent!':score>=3?'Good job!':'Keep practising!');};document.querySelector('#reset').onclick=build;form.addEventListener('submit',e=>e.preventDefault());
-</script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#192d2a">
+  <title>The Motherland Calls! | English Project</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="quiz.js" defer></script>
+  <script src="statue-mesh.js" defer></script>
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="On this page">
+      <span>ENGLISH PROJECT</span>
+      <div>
+        <a href="#words">Word bank</a>
+        <a href="#quiz">Take the quiz ↓</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <article class="reading">
+        <p class="eyebrow">Mamayev Kurgan · Volgograd</p>
+        <h1 id="title">The Motherland Calls!</h1>
+        <p>The Motherland Calls is a <a class="word" href="#colossal">colossal</a> statue in Volgograd, Russia. It stands on a hill called Mamayev Kurgan. With its sword, it is 85 metres tall.</p>
+        <p>The <a class="word" href="#memorial">memorial</a> opened in 1967. It helps people remember the Battle of Stalingrad. The woman holds a sword high in one hand. Her other arm is <a class="word" href="#outstretched">outstretched</a>, as if she is calling to someone. She is a symbol of <a class="word" href="#courage">courage</a>.</p>
+        <p>Today, visitors can walk up the hill, enjoy the view and <a class="word" href="#capture">capture</a> it in a photo. Try the model and look at the statue’s <a class="word" href="#silhouette">silhouette</a> from different sides.</p>
+      </article>
+      <figure class="viewer">
+        <div class="stage">
+          <img id="statue-poster" src="statue.webp" alt="A small 3D recreation of the statue with one arm raised and the other stretched out">
+          <canvas id="statue" aria-label="Interactive 3D recreation of The Motherland Calls" aria-describedby="viewer-help" tabindex="0" hidden></canvas>
+          <div class="viewer-controls" id="viewer-controls" role="group" aria-label="Model controls" hidden>
+            <button type="button" data-view="left" aria-label="Turn left">↶</button>
+            <button type="button" data-view="right" aria-label="Turn right">↷</button>
+            <button type="button" data-view="out" aria-label="Zoom out">−</button>
+            <button type="button" data-view="in" aria-label="Zoom in">+</button>
+          </div>
+        </div>
+        <figcaption class="viewer-bar">
+          <span id="viewer-help" hidden>Drag to turn or use the arrow keys. Use + and − to zoom.</span>
+          <a href="motherland.glb" download>Download the stylized 3D model ↓</a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <dl class="facts">
+      <div><dt>Height</dt><dd>85 m</dd></div>
+      <div><dt>Year opened</dt><dd>1967</dd></div>
+      <div><dt>City</dt><dd>Volgograd</dd></div>
+    </dl>
+
+    <section class="section" id="words" aria-labelledby="words-title">
+      <h2 id="words-title">Word bank</h2>
+      <p class="intro">Tap a highlighted word in the story to find its meaning here.</p>
+      <dl class="word-bank">
+        <div id="colossal"><dt>colossal</dt><dd>Very large. <span lang="ru">огромный</span></dd></div>
+        <div id="memorial"><dt>memorial</dt><dd>A place or object that helps us remember people or an event. <span lang="ru">мемориал</span></dd></div>
+        <div id="outstretched"><dt>outstretched</dt><dd>Held straight out. <span lang="ru">вытянутый</span></dd></div>
+        <div id="courage"><dt>courage</dt><dd>Doing something even when you feel scared. <span lang="ru">смелость</span></dd></div>
+        <div id="capture"><dt>capture</dt><dd>To catch a moment in a photo. <span lang="ru">запечатлеть</span></dd></div>
+        <div id="silhouette"><dt>silhouette</dt><dd>The outline of a person or thing, often seen against a bright background. <span lang="ru">силуэт</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="section quiz" id="quiz" aria-labelledby="quiz-title">
+      <h2 id="quiz-title">Let’s check!</h2>
+      <p class="intro">Choose one answer for each question. You can change your answers and check again.</p>
+      <noscript><p>Turn on JavaScript to take the quiz.</p></noscript>
+      <form id="quiz-form" hidden>
+        <div id="questions"></div>
+        <div class="actions">
+          <button type="submit">Check answers</button>
+          <button type="reset" class="secondary">Start over</button>
+          <span id="result" role="status"></span>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <p>History source · <a href="https://whc.unesco.org/en/tentativelists/5936/">UNESCO</a></p>
+      <p><a href="https://zenodo.org/records/21172214">Original 3D scan by Scan the World</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></p>
+    </footer>
+  </main>
+</body>
+</html>
