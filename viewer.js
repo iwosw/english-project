@@ -54,7 +54,7 @@
 
   let worker;
   try {
-    worker = new Worker("./scan-decoder.js");
+    worker = new Worker("./scan-decoder.js?v=0549218");
   } catch {
     status.textContent = unavailable;
     return;

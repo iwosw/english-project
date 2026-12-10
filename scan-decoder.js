@@ -1,11 +1,11 @@
 /* The supplied Scan the World model is a single Draco-compressed GLB mesh. */
-importScripts("./vendor/draco/draco_wasm_wrapper_gltf.js");
+importScripts("./assets/draco/draco_wasm_wrapper_gltf.js");
 
 async function loadScan() {
   const [response, module] = await Promise.all([
     fetch("./motherland.glb"),
     DracoDecoderModule({
-      locateFile: (file) => new URL("./vendor/draco/" + file, self.location.href).href,
+      locateFile: (file) => new URL("./assets/draco/" + file, self.location.href).href,
     }),
   ]);
 
