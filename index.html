@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#192d2a">
   <title>The Motherland Calls! | English Project</title>
-  <link rel="stylesheet" href="styles.css?v=20d4ca6">
+  <link rel="stylesheet" href="styles.css?v=f037998">
   <script src="quiz.js" defer></script>
+  <script src="viewer.js?v=9f60073" defer></script>
 </head>
 <body>
   <header>
@@ -29,10 +30,19 @@
         <p>Today, visitors can walk up the hill, enjoy the view and <a class="word" href="#capture">capture</a> it in a photo. Try the model and look at the statue’s <a class="word" href="#silhouette">silhouette</a> from different sides.</p>
       </article>
       <figure class="viewer">
-        <iframe title="Interactive 3D scan of The Motherland Calls" src="https://sketchfab.com/models/893bf47bc20b4d6d9b88a55c9d40dfe9/embed?autostart=1&amp;ui_theme=dark" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
+        <div class="viewer-stage">
+          <canvas id="statue" aria-label="Interactive 3D scan of The Motherland Calls" aria-describedby="viewer-help" tabindex="0" hidden></canvas>
+          <p id="viewer-status" role="status">Turn on JavaScript to view the 3D scan.</p>
+          <div class="viewer-controls" id="viewer-controls" role="group" aria-label="3D model controls" hidden>
+            <button type="button" data-view="left" aria-label="Turn left">↶</button>
+            <button type="button" data-view="right" aria-label="Turn right">↷</button>
+            <button type="button" data-view="out" aria-label="Zoom out">−</button>
+            <button type="button" data-view="in" aria-label="Zoom in">+</button>
+          </div>
+        </div>
         <figcaption class="viewer-bar">
-          <span>Drag to turn · Pinch to zoom</span>
-          <a href="https://sketchfab.com/3d-models/the-motherland-calls-893bf47bc20b4d6d9b88a55c9d40dfe9" target="_blank" rel="noopener">Open on Sketchfab ↗</a>
+          <span id="viewer-help" hidden>Drag to turn · Use + and − to zoom</span>
+          <a href="motherland.glb" download>Download the 3D scan ↓</a>
         </figcaption>
       </figure>
     </section>
@@ -72,7 +82,7 @@
 
     <footer>
       <p>History source · <a href="https://whc.unesco.org/en/tentativelists/5936/">UNESCO</a></p>
-      <p>3D scan by <a href="https://sketchfab.com/3d-models/the-motherland-calls-893bf47bc20b4d6d9b88a55c9d40dfe9">Neo_minigan</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+      <p>3D scan by <a href="https://zenodo.org/records/21172214">Scan the World</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></p>
     </footer>
   </main>
 </body>
