@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171d17">
+  <meta name="description" content="Explore the history and design of Arlington’s Tomb of the Unknown Soldier, learn new English words, and take a short quiz.">
+  <title>Tomb of the Unknown Soldier · English Project</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead" id="top">
+    <div class="wrap masthead-inner">
+      <a class="project" href="../"><span class="mark" aria-hidden="true">✦</span> English Project</a>
+      <nav aria-label="On this page">
+        <a href="#story">Story</a>
+        <a href="#monument">Monument</a>
+        <a href="#words">Words</a>
+        <a href="#quiz">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">Arlington, Virginia · United States</p>
+        <h1 id="title">Tomb of the <em>Unknown</em> Soldier</h1>
+        <p class="standfirst">One unnamed soldier was buried here in 1921. Today, the Tomb helps people remember all those who died in service and could not be identified.</p>
+        <a class="button primary" href="#story">Read the story <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/tomb.webp" width="1600" height="1068" fetchpriority="high" alt="The marble Tomb beside the columned Memorial Amphitheater, lit by the morning sun">
+        <figcaption><span>Fig. 01</span> The Tomb at Arlington National Cemetery <span>2018</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="story paper" id="story" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">01 / The story</p>
+          <h2 id="story-title">A grave without a name</h2>
+        </div>
+        <div class="story-grid">
+          <div class="reading">
+            <p>The Tomb of the Unknown Soldier is a <a href="#word-memorial">memorial</a> at Arlington National Cemetery, near Washington, D.C. On November 11, 1921, an American soldier from World War I was <a href="#word-bury">buried</a> there. No one knew his name. His grave gave families of other unidentified soldiers a place to remember their loved ones.</p>
+            <p>The first Tomb was a simple stone slab. In 1932, a large white <a href="#word-marble">marble</a> monument was added. Three figures on one end represent Peace, Victory, and Valor. The other end has an <a href="#word-inscription">inscription</a>. A <a href="#word-wreath">wreath</a> is a ring of leaves or flowers; there are three carved wreaths on each long side.</p>
+            <p>Two more unknown soldiers, from World War II and the Korean War, were buried beside the Tomb in 1958. A soldier from the Vietnam War was buried there in 1984, but DNA testing <a href="#word-identify">identified</a> him as Michael Blassie in 1998. His family buried him in Missouri. The Vietnam crypt is now empty.</p>
+            <p>The Tomb has been guarded day and night since 1937. A <a href="#word-sentinel">sentinel</a> takes 21 steps at a time. The number 21 refers to the 21-gun salute, a military honor.</p>
+          </div>
+          <dl class="timeline">
+            <div><dt>1921</dt><dd>The first Unknown Soldier is buried.</dd></div>
+            <div><dt>1932</dt><dd>The marble monument is added.</dd></div>
+            <div><dt>1937</dt><dd>A 24-hour guard begins.</dd></div>
+            <div><dt>1958</dt><dd>Two more Unknowns are buried.</dd></div>
+          </dl>
+        </div>
+        <div class="archive">
+          <figure>
+            <a href="assets/arlington-1923.webp"><img src="assets/arlington-1923.webp" width="900" height="697" loading="lazy" alt="Black-and-white photograph of the early Tomb with flowers on its marble slab"></a>
+            <figcaption><span>Fig. 02</span> The original Tomb <span>1923</span></figcaption>
+          </figure>
+          <figure>
+            <a href="assets/tomb-guard.webp"><img src="assets/tomb-guard.webp" width="1000" height="667" loading="lazy" alt="Two Tomb Guard sentinels in formal uniform during the Changing of the Guard"></a>
+            <figcaption><span>Fig. 03</span> Changing of the Guard <span>2021</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="monument wrap" id="monument" aria-labelledby="monument-title">
+      <div class="section-heading">
+        <p class="eyebrow">02 / In stone</p>
+        <h2 id="monument-title">Four sides of the Tomb</h2>
+        <p class="section-intro">Choose a side to turn the simplified 3D model.</p>
+      </div>
+      <fieldset class="viewer">
+        <legend class="sr-only">Side of the monument</legend>
+        <div class="view-options">
+          <label><input type="radio" name="face" value="east" checked> East</label>
+          <label><input type="radio" name="face" value="south"> South</label>
+          <label><input type="radio" name="face" value="west"> West</label>
+          <label><input type="radio" name="face" value="north"> North</label>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <div class="model">
+            <div class="stone body">
+              <div class="face east">
+                <svg viewBox="0 0 94 78">
+                  <defs>
+                    <g id="figure">
+                      <path d="M-5 5C-8 7-10 14-9 24l-3 27h24L9 24C10 14 8 7 5 5Z" fill="#b5a587" stroke="#796b54" stroke-width=".7"/>
+                      <ellipse cy="1" rx="4.7" ry="6.4" fill="#cfc0a1" stroke="#796b54" stroke-width=".6"/>
+                      <path d="M-5 9l2 14-3 26M4 10l-1 15 3 24M-2 27l1 20" fill="none" stroke="#897b61" stroke-width=".8"/>
+                    </g>
+                  </defs>
+                  <use href="#figure" x="22" y="17"/><use href="#figure" x="47" y="13"/><use href="#figure" x="72" y="17"/>
+                </svg>
+              </div>
+              <div class="face south">
+                <svg viewBox="0 0 144 78">
+                  <defs>
+                    <g id="carved-wreath" fill="none" stroke="#8d8065" stroke-width="1.2">
+                      <path d="M0 19C-28 3-17-19 0-19S28 3 0 19Z"/>
+                      <path d="M-5 15q-13-2-12-10 9 2 12 10m-9-8q-8-4-5-13 7 5 5 13m-4-11q-3-7 4-12 3 6-4 12m6-10q3-8 11-7-2 7-11 7M5 15q13-2 12-10-9 2-12 10m9-8q8-4 5-13-7 5-5 13m4-11q3-7-4-12-3 6 4 12m-6-10q-3-8-11-7 2 7 11 7"/>
+                      <path d="m-5 22 5-4 5 4"/>
+                    </g>
+                    <g id="three-wreaths"><use href="#carved-wreath" x="26" y="34"/><use href="#carved-wreath" x="72" y="34"/><use href="#carved-wreath" x="118" y="34"/></g>
+                  </defs>
+                  <use href="#three-wreaths"/>
+                </svg>
+              </div>
+              <div class="face west"><span>Here rests in<br>honored glory<br>an American<br>soldier known<br>but to God</span></div>
+              <div class="face north"><svg viewBox="0 0 144 78"><use href="#three-wreaths"/></svg></div>
+              <div class="face top"></div>
+            </div>
+            <div class="stone base">
+              <div class="face east"></div><div class="face south"></div><div class="face west"></div><div class="face north"></div><div class="face top"></div>
+            </div>
+          </div>
+        </div>
+        <div class="face-notes">
+          <p data-face="east"><strong>East · The figures.</strong> Three carved figures stand for Peace, Victory, and Valor (courage).</p>
+          <p data-face="south"><strong>South · The wreaths.</strong> Three wreaths are carved into this long side of the Tomb.</p>
+          <p data-face="west"><strong>West · The inscription.</strong> “Here rests in honored glory an American soldier known but to God.”</p>
+          <p data-face="north"><strong>North · The wreaths.</strong> Three more wreaths mirror the carvings on the south side.</p>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="words paper" id="words" aria-labelledby="words-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">03 / Vocabulary</p>
+          <h2 id="words-title">Word bank</h2>
+          <p class="section-intro">Words from the story, with simple meanings and Russian translations.</p>
+        </div>
+        <dl class="word-bank">
+          <div id="word-memorial"><dt>memorial</dt><dd>A place or object that helps us remember a person or event. <span lang="ru">мемориал</span></dd></div>
+          <div id="word-bury"><dt>bury</dt><dd>To put a dead person in a grave. <span lang="ru">хоронить</span></dd></div>
+          <div id="word-marble"><dt>marble</dt><dd>A hard stone often used for statues and buildings. <span lang="ru">мрамор</span></dd></div>
+          <div id="word-inscription"><dt>inscription</dt><dd>Words cut into stone or written on an object. <span lang="ru">надпись</span></dd></div>
+          <div id="word-wreath"><dt>wreath</dt><dd>A ring of flowers or leaves. <span lang="ru">венок</span></dd></div>
+          <div id="word-identify"><dt>identify</dt><dd>To find out who someone is. <span lang="ru">установить личность</span></dd></div>
+          <div id="word-sentinel"><dt>sentinel</dt><dd>A soldier who stands guard. <span lang="ru">часовой</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="quiz wrap" id="quiz" aria-labelledby="quiz-title">
+      <div class="section-heading">
+        <p class="eyebrow">04 / Reading check</p>
+        <h2 id="quiz-title">What do you remember?</h2>
+        <p class="section-intro">Choose one answer per question. You can try again.</p>
+      </div>
+      <noscript><p>Turn on JavaScript to check your answers.</p></noscript>
+      <form id="quiz-form" hidden>
+        <fieldset class="question" data-answer="arlington">
+          <legend><span>01.</span> Where is the Tomb?</legend>
+          <label><input type="radio" name="place" value="capitol" required> In the U.S. Capitol</label>
+          <label><input type="radio" name="place" value="arlington"> At Arlington National Cemetery</label>
+          <label><input type="radio" name="place" value="missouri"> In Missouri</label>
+          <p class="feedback" hidden><strong></strong> The Tomb is at Arlington National Cemetery, Virginia.</p>
+        </fieldset>
+        <fieldset class="question" data-answer="1921">
+          <legend><span>02.</span> When was the first Unknown Soldier buried there?</legend>
+          <label><input type="radio" name="year" value="1921" required> 1921</label>
+          <label><input type="radio" name="year" value="1932"> 1932</label>
+          <label><input type="radio" name="year" value="1958"> 1958</label>
+          <p class="feedback" hidden><strong></strong> The first burial was on November 11, 1921.</p>
+        </fieldset>
+        <fieldset class="question" data-answer="marble">
+          <legend><span>03.</span> What stone is the monument made of?</legend>
+          <label><input type="radio" name="stone" value="granite" required> Granite</label>
+          <label><input type="radio" name="stone" value="sandstone"> Sandstone</label>
+          <label><input type="radio" name="stone" value="marble"> Marble</label>
+          <p class="feedback" hidden><strong></strong> The monument is made of white marble.</p>
+        </fieldset>
+        <fieldset class="question" data-answer="identified">
+          <legend><span>04.</span> Why is the Vietnam War crypt empty?</legend>
+          <label><input type="radio" name="crypt" value="unused" required> No one was ever buried in it.</label>
+          <label><input type="radio" name="crypt" value="identified"> The soldier was identified and buried elsewhere.</label>
+          <label><input type="radio" name="crypt" value="moved"> The whole monument was moved.</label>
+          <p class="feedback" hidden><strong></strong> DNA testing identified Michael Blassie in 1998, and his family buried him in Missouri.</p>
+        </fieldset>
+        <fieldset class="question" data-answer="21">
+          <legend><span>05.</span> How many steps does a sentinel take at a time?</legend>
+          <label><input type="radio" name="steps" value="12" required> 12</label>
+          <label><input type="radio" name="steps" value="20"> 20</label>
+          <label><input type="radio" name="steps" value="21"> 21</label>
+          <p class="feedback" hidden><strong></strong> The sentinel takes 21 steps, a reference to the 21-gun salute.</p>
+        </fieldset>
+        <div class="actions">
+          <button class="button primary" type="submit">Check answers</button>
+          <button class="button secondary" type="reset">Start over</button>
+          <p id="result" role="status" aria-atomic="true"></p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="eyebrow">Sources &amp; photo credits</p>
+        <p>History: <a href="https://www.arlingtoncemetery.mil/Explore/Monuments-and-Memorials/Tomb-of-the-Unknown-Soldier">Arlington National Cemetery</a> · <a href="https://www.cfa.gov/about-cfa/design-topics/military-cemeteries/tomb-unknown-soldier-arlington-national-cemetery">U.S. Commission of Fine Arts</a></p>
+        <p>Figs. 01 &amp; 03: <a href="https://commons.wikimedia.org/wiki/File:Tomb_of_the_Unknown_Soldier_July_2021.jpg">Elizabeth Fraser / U.S. Army</a> · Fig. 02: <a href="https://blogs.loc.gov/law/2021/11/100th-anniversary-of-the-tomb-of-the-unknown-soldier/">Harris &amp; Ewing / Library of Congress</a></p>
+      </div>
+      <a class="back-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
