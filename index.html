@@ -7,8 +7,6 @@
   <title>The Motherland Calls! | English Project</title>
   <link rel="stylesheet" href="styles.css">
   <script src="quiz.js" defer></script>
-  <script src="statue-mesh.js" defer></script>
-  <script src="viewer.js" defer></script>
 </head>
 <body>
   <header>
@@ -31,19 +29,10 @@
         <p>Today, visitors can walk up the hill, enjoy the view and <a class="word" href="#capture">capture</a> it in a photo. Try the model and look at the statue’s <a class="word" href="#silhouette">silhouette</a> from different sides.</p>
       </article>
       <figure class="viewer">
-        <div class="stage">
-          <img id="statue-poster" src="statue.webp" alt="A small 3D recreation of the statue with one arm raised and the other stretched out">
-          <canvas id="statue" aria-label="Interactive 3D recreation of The Motherland Calls" aria-describedby="viewer-help" tabindex="0" hidden></canvas>
-          <div class="viewer-controls" id="viewer-controls" role="group" aria-label="Model controls" hidden>
-            <button type="button" data-view="left" aria-label="Turn left">↶</button>
-            <button type="button" data-view="right" aria-label="Turn right">↷</button>
-            <button type="button" data-view="out" aria-label="Zoom out">−</button>
-            <button type="button" data-view="in" aria-label="Zoom in">+</button>
-          </div>
-        </div>
+        <iframe title="Interactive 3D scan of The Motherland Calls" src="https://sketchfab.com/models/893bf47bc20b4d6d9b88a55c9d40dfe9/embed?autostart=1&amp;ui_theme=dark" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
         <figcaption class="viewer-bar">
-          <span id="viewer-help" hidden>Drag to turn or use the arrow keys. Use + and − to zoom.</span>
-          <a href="motherland.glb" download>Download the stylized 3D model ↓</a>
+          <span>Drag to turn · Pinch to zoom</span>
+          <a href="https://sketchfab.com/3d-models/the-motherland-calls-893bf47bc20b4d6d9b88a55c9d40dfe9" target="_blank" rel="noopener">Open on Sketchfab ↗</a>
         </figcaption>
       </figure>
     </section>
@@ -83,7 +72,7 @@
 
     <footer>
       <p>History source · <a href="https://whc.unesco.org/en/tentativelists/5936/">UNESCO</a></p>
-      <p><a href="https://zenodo.org/records/21172214">Original 3D scan by Scan the World</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></p>
+      <p>3D scan by <a href="https://sketchfab.com/3d-models/the-motherland-calls-893bf47bc20b4d6d9b88a55c9d40dfe9">Neo_minigan</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
     </footer>
   </main>
 </body>
