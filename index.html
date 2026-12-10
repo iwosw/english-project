@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#192d2a">
   <title>The Motherland Calls! | English Project</title>
-  <link rel="stylesheet" href="styles.css?v=f037998">
+  <link rel="stylesheet" href="styles.css?v=0c5c369">
   <script src="quiz.js" defer></script>
   <script src="viewer.js?v=c3b502a" defer></script>
 </head>
@@ -29,22 +29,34 @@
         <p>The <a class="word" href="#memorial">memorial</a> opened in 1967. It helps people remember the Battle of Stalingrad. The woman holds a sword high in one hand. Her other arm is <a class="word" href="#outstretched">outstretched</a>, as if she is calling to someone. She is a symbol of <a class="word" href="#courage">courage</a>.</p>
         <p>Today, visitors can walk up the hill, enjoy the view and <a class="word" href="#capture">capture</a> it in a photo. Try the model and look at the statue’s <a class="word" href="#silhouette">silhouette</a> from different sides.</p>
       </article>
-      <figure class="viewer">
-        <div class="viewer-stage">
-          <canvas id="statue" aria-label="Interactive 3D scan of The Motherland Calls" aria-describedby="viewer-help" tabindex="0" hidden></canvas>
-          <p id="viewer-status" role="status">Turn on JavaScript to view the 3D scan.</p>
-          <div class="viewer-controls" id="viewer-controls" role="group" aria-label="3D model controls" hidden>
-            <button type="button" data-view="left" aria-label="Turn left">↶</button>
-            <button type="button" data-view="right" aria-label="Turn right">↷</button>
-            <button type="button" data-view="out" aria-label="Zoom out">−</button>
-            <button type="button" data-view="in" aria-label="Zoom in">+</button>
+      <div class="monument-media">
+        <figure class="viewer">
+          <div class="viewer-stage">
+            <canvas id="statue" aria-label="Interactive 3D scan of The Motherland Calls" aria-describedby="viewer-help" tabindex="0" hidden></canvas>
+            <p id="viewer-status" role="status">Turn on JavaScript to view the 3D scan.</p>
+            <div class="viewer-controls" id="viewer-controls" role="group" aria-label="3D model controls" hidden>
+              <button type="button" data-view="left" aria-label="Turn left">↶</button>
+              <button type="button" data-view="right" aria-label="Turn right">↷</button>
+              <button type="button" data-view="out" aria-label="Zoom out">−</button>
+              <button type="button" data-view="in" aria-label="Zoom in">+</button>
+            </div>
           </div>
+          <figcaption class="viewer-bar">
+            <span id="viewer-help" hidden>Drag to turn · Use + and − to zoom</span>
+            <a href="motherland.glb" download>Download the 3D scan ↓</a>
+          </figcaption>
+        </figure>
+        <div class="photo-strip" role="group" aria-label="Photographs of the monument">
+          <a href="assets/motherland-day.webp" target="_blank" rel="noopener">
+            <img src="assets/motherland-day.webp" width="800" height="1001" loading="lazy" decoding="async" alt="The statue against a blue sky">
+            <span class="photo-caption">Daylight <span aria-hidden="true">↗</span></span>
+          </a>
+          <a href="assets/motherland-night.webp" target="_blank" rel="noopener">
+            <img src="assets/motherland-night.webp" width="1083" height="1624" loading="lazy" decoding="async" alt="The statue lit up at night, photographed by Sergey Dvoryanchikov">
+            <span class="photo-caption">At night <span aria-hidden="true">↗</span></span>
+          </a>
         </div>
-        <figcaption class="viewer-bar">
-          <span id="viewer-help" hidden>Drag to turn · Use + and − to zoom</span>
-          <a href="motherland.glb" download>Download the 3D scan ↓</a>
-        </figcaption>
-      </figure>
+      </div>
     </section>
 
     <dl class="facts">

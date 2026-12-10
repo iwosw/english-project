@@ -105,6 +105,40 @@ h2 { font-size: clamp(31px, 5vw, 47px); }
   font-size: 13px;
 }
 .viewer-bar a { color: #f6d69d; font-weight: 700; }
+.monument-media { min-width: 0; }
+.photo-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+.photo-strip a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #d5d9cd;
+  border-radius: 12px;
+  background: #fff;
+  text-decoration: none;
+  transition: border-color 150ms;
+}
+.photo-strip a:hover { border-color: #48765c; }
+.photo-strip img {
+  display: block;
+  width: 100%;
+  height: clamp(120px, 24vw, 158px);
+  object-fit: contain;
+  background: #e8e9de;
+}
+.photo-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 12px;
+  color: #244d3b;
+  font-size: 13px;
+  font-weight: 750;
+}
+.photo-strip a:hover .photo-caption { text-decoration: underline; }
 .facts {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
